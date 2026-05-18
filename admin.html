@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Ratayana.lk</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="admin-body">
+
+    <!-- Admin Header -->
+    <header class="admin-header-top">
+        <div class="admin-header-content">
+            <a href="index.html" class="admin-logo">
+                <span class="logo-icon">🌍</span>
+                Ratayana<span>.lk</span>
+            </a>
+            <h2>Admin Dashboard</h2>
+            <a href="index.html" class="btn-back">← Back to Site</a>
+        </div>
+    </header>
+
+    <!-- Admin Main Content -->
+    <main class="admin-main-new">
+        <div class="admin-tabs-container">
+            <button class="admin-main-tab active" data-target="users-section">
+                👥 Users Management
+            </button>
+            <button class="admin-main-tab" data-target="content-section">
+                📝 Content Management
+            </button>
+        </div>
+
+        <div class="admin-content-area">
+            <!-- Users Management Section -->
+            <section id="users-section" class="admin-section-panel active">
+                <div class="section-header">
+                    <h3>👥 Users Management</h3>
+                    <button class="btn btn-primary" id="downloadUsersBtn">📥 Download Report (XLS)</button>
+                </div>
+                
+                <div class="table-container">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Mobile Number</th>
+                                <th>Registration Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="users-table-body">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Content Management Section -->
+            <section id="content-section" class="admin-section-panel">
+                <div class="section-header flex-between">
+                    <div>
+                        <h3>📝 Content Management</h3>
+                        <p>Manage articles, guides, and country information</p>
+                    </div>
+                    <div class="section-actions">
+                        <button class="btn btn-primary" id="add-article-btn">+ Add Article</button>
+                        <button class="btn btn-secondary" id="view-countries-btn">🌍 View Countries</button>
+                    </div>
+                </div>
+
+                <div class="content-view-mode">
+                    <div id="articles-view-wrapper">
+                        <div id="articles-grid" class="articles-grid">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+
+                    <div id="countries-view" class="countries-view" style="display: none;">
+                        <div class="back-btn-container">
+                            <button class="btn btn-secondary" id="back-to-articles">← Back to Articles</button>
+                        </div>
+                        <div class="country-grid" id="admin-countries-grid">
+                            <!-- Populated via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Country Edit Modal (Admin View) -->
+    <div id="country-edit-modal" class="modal-overlay">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3>Edit Country</h3>
+                <button class="close-modal-btn" id="close-country-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="country-edit-form">
+                    <input type="hidden" id="edit-country-id">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Country Name (English)</label>
+                            <input type="text" id="edit-country-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Country Name (Sinhala)</label>
+                            <input type="text" id="edit-country-sinhala" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Description</label>
+                            <textarea id="edit-country-description" rows="3"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancel-country-edit">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Changes</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Article Add/Edit Modal -->
+    <div id="article-modal" class="modal-overlay">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h3 id="article-modal-title">Add New Article</h3>
+                <button class="close-modal-btn" id="close-article-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="article-form">
+                    <input type="hidden" id="article-id">
+                    
+                    <div class="form-group">
+                        <label>Country</label>
+                        <select id="article-country" required>
+                            <option value="">Select Country</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select id="article-category" required>
+                            <option value="">Select Category</option>
+                            <option value="Jobs">Jobs & Vacancies</option>
+                            <option value="Visas">Visa Information</option>
+                            <option value="Education">Education & Courses</option>
+                            <option value="CostOfLiving">Cost of Living</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Article Title</label>
+                        <input type="text" id="article-title" required placeholder="Enter article title">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Article Content</label>
+                        <textarea id="article-content" rows="8" required placeholder="Enter detailed content..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Feature Image</label>
+                        <div class="file-input-wrapper">
+                            <input type="file" id="article-image" accept="image/*">
+                            <img id="image-preview" style="max-width: 200px; margin-top: 10px; display: none;">
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" id="cancel-article">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Article</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Logic -->
+    <script src="js/admin.js"></script>
+</body>
+</html>

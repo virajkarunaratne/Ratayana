@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratayana.lk | හරියට දැනගෙන රටයන්න</title>
+    <meta name="description" content="රට යන්න කලින් දැනගත යුතු සියලුම දේ. ශ්‍රී ලාංකිකයන් සඳහා රැකියා, වීසා, පාඨමාලා සහ ජීවන වියදම් පිළිබඳ සම්පූර්ණ මාර්ගෝපදේශ.">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </span>
+                Ratayana<span>.lk</span>
+            </a>
+            <div class="header-actions">
+                <a href="index.html" class="nav-link">Home</a>
+                <button class="btn-profile" id="profileBtn" style="display: none;">Profile</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>හරියට දැනගෙන<br><span>රටයන්න</span></h1>
+            <p>රට යන්න කලින් දැනගත යුතු සියලුම දේ:<br>රැකියා • වීසා • පාඨමාලා • ජීවන වියදම්</p>
+            
+            <div class="search-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="countrySearch" class="search-input" placeholder="ඔබ යාමට කැමති රට සොයන්න...">
+            </div>
+            
+            <div class="trending-tags">
+                <div class="tag">🔥 ජපානය</div>
+                <div class="tag">🔥 UK</div>
+                <div class="tag">🔥 ඔස්ට්‍රේලියාව</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Countries -->
+    <section class="py-section bg-white">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <div class="section-icon">🔥</div>
+                <div>
+                    <h2 class="section-title">ජනප්‍රිය රටවල්</h2>
+                    <span class="section-subtitle">Trending Destinations</span>
+                </div>
+            </div>
+            <div class="country-grid" id="popular-grid">
+                
+                <div class="country-card">
+                    <div class="country-badge">JP</div>
+                    <div class="card-img-wrap">
+                        <img src="images/japan.jpg" alt="Japan" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkphcGFuPC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ජපානය</h3>
+                        <div class="card-en-title">Japan</div>
+                        <p class="card-summary">ශක්තිමත් ආර්ථිකයක් සහ උසස් ජීවන තත්ත්වයක් සහිත රටකි.</p>
+                        <a href="country/japan/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card">
+                    <div class="country-badge">AU</div>
+                    <div class="card-img-wrap">
+                        <img src="images/australia.jpg" alt="Australia" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkF1c3RyYWxpYTwvdGV4dD48L3N2Zz4='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ඔස්ට්‍රේලියාව</h3>
+                        <div class="card-en-title">Australia</div>
+                        <p class="card-summary">අධ්‍යාපනයට සහ ස්ථිර පදිංචියට (PR) ඉතාමත් සුදුසු රටකි.</p>
+                        <a href="country/australia/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card">
+                    <div class="country-badge">GB</div>
+                    <div class="card-img-wrap">
+                        <img src="images/uk.jpg" alt="UK" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPlVLOC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">එක්සත් රාජධානිය</h3>
+                        <div class="card-en-title">UK</div>
+                        <p class="card-summary">අධ්‍යාපනය සහ වෘත්තීය දියුණුව සඳහා ඉතා ප්‍රකට රටකි.</p>
+                        <a href="country/uk/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card">
+                    <div class="country-badge">KR</div>
+                    <div class="card-img-wrap">
+                        <img src="images/korea.jpg" alt="Korea" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPktvcmVhPC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">දකුණු කොරියාව</h3>
+                        <div class="card-en-title">South Korea</div>
+                        <p class="card-summary">කර්මාන්තශාලා රැකියා සඳහා ශ්‍රී ලාංකිකයන්ට ඇති හොඳම අවස්ථාව.</p>
+                        <a href="country/korea/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- All Countries -->
+    <section class="py-section">
+        <div class="container">
+            <div class="section-title-wrapper">
+                <div class="section-icon blue">🌍</div>
+                <div>
+                    <h2 class="section-title">සියලුම රටවල්</h2>
+                    <span class="section-subtitle">Explore All Countries</span>
+                </div>
+            </div>
+            
+            <div class="country-grid all-countries" id="all-grid">
+                
+                <div class="country-card" data-search="italy ඉතාලිය">
+                    <div class="country-badge">IT</div>
+                    <div class="card-img-wrap">
+                        <img src="images/italy.jpg" alt="Italy" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkl0YWx5PC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ඉතාලිය</h3>
+                        <div class="card-en-title">Italy</div>
+                        <p class="card-summary">යුරෝපීය සංස්කෘතියක් සහ හොඳ ජීවන තත්වයක්.</p>
+                        <a href="country/italy/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="uae dubai ඩුබායි">
+                    <div class="country-badge">AE</div>
+                    <div class="card-img-wrap">
+                        <img src="images/dubai.jpg" alt="Dubai" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPlVBRTwvdGV4dD48L3N2Zz4='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ඩුබායි</h3>
+                        <div class="card-en-title">UAE / Dubai</div>
+                        <p class="card-summary">මැදපෙරදිග රැකියා සඳහා වැඩිම ඉල්ලුමක් ඇති රට.</p>
+                        <a href="country/dubai/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="canada කැනඩාව">
+                    <div class="country-badge">CA</div>
+                    <div class="card-img-wrap">
+                        <img src="images/canada.jpg" alt="Canada" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkNhbmFkYTwvdGV4dD48L3N2Zz4='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">කැනඩාව</h3>
+                        <div class="card-en-title">Canada</div>
+                        <p class="card-summary">ස්ථිර පදිංචිය (PR) සඳහා ලොව පුරා ප්‍රසිද්ධ රටකි.</p>
+                        <a href="country/canada/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="germany ජර්මනිය">
+                    <div class="country-badge">DE</div>
+                    <div class="card-img-wrap">
+                        <img src="images/germany.jpg" alt="Germany" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkdlcm1hbnk8L3RleHQ+PC9zdmc+'">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">ජර්මනිය</h3>
+                        <div class="card-en-title">Germany</div>
+                        <p class="card-summary">යුරෝපයේ ආර්ථිකය හා තාක්ෂණික දියුණුවෙන් ඉහළම රට.</p>
+                        <a href="country/germany/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+                
+                <div class="country-card" data-search="new zealand නවසීලන්තය">
+                    <div class="country-badge">NZ</div>
+                    <div class="card-img-wrap">
+                        <img src="images/newzealand.jpg" alt="New Zealand" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPk5ldyBaZWFsYW5kPC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">නවසීලන්තය</h3>
+                        <div class="card-en-title">New Zealand</div>
+                        <p class="card-summary">සාමකාමී පරිසරයක් සහ හොඳ රැකියා අවස්ථා.</p>
+                        <a href="country/new-zealand/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="cyprus සයිප්‍රස්">
+                    <div class="country-badge">CY</div>
+                    <div class="card-img-wrap">
+                        <img src="images/cyprus.jpg" alt="Cyprus" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkN5cHJ1czwvdGV4dD48L3N2Zz4='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">සයිප්‍රස්</h3>
+                        <div class="card-en-title">Cyprus</div>
+                        <p class="card-summary">සංචාරක සහ සේවා අංශයේ හොඳ රැකියා අවස්ථා.</p>
+                        <a href="country/cyprus/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="romania රුමේනියාව">
+                    <div class="country-badge">RO</div>
+                    <div class="card-img-wrap">
+                        <img src="images/romania.jpg" alt="Romania" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPlJvbWFuaWE8L3RleHQ+PC9zdmc+'">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">රුමේනියාව</h3>
+                        <div class="card-en-title">Romania</div>
+                        <p class="card-summary">යුරෝපයේ රැකියා සඳහා වේගයෙන් දියුණු වන රටකි.</p>
+                        <a href="country/romania/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="country-card" data-search="malta මෝල්ටා">
+                    <div class="country-badge">MT</div>
+                    <div class="card-img-wrap">
+                        <img src="images/malta.jpg" alt="Malta" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9IiNlZWVlZWUiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiLz48dGV4dCB4PSI1MCUiIHk9IjUwJSIgZmlsbD0iIzY2NiIgZm9udC1zaXplPSIyNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPk1hbHRhPC90ZXh0Pjwvc3ZnPg=='">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">මෝල්ටා</h3>
+                        <div class="card-en-title">Malta</div>
+                        <p class="card-summary">අධ්‍යාපනය සහ යුරෝපීය රැකියා සඳහා හොඳම තේරීමක්.</p>
+                        <a href="country/malta/index.html" class="btn-card">විස්තර බලන්න <span>→</span></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-quote-section">
+                <div class="footer-quote">
+                    "අනාගතය සැලසුම් කල යුත්තේ<br>නිවැරදි තොරතුරු මතයි."
+                </div>
+                <p class="footer-desc">
+                    ඔබේ Migration සිහිනය සඵල කර ගැනීමට අවශ්‍ය මූලික පදනම අප සපයන්නෙමු.
+                </p>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    RATAYANA.LK &copy; 2026
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mandatory Auth Wall -->
+    <div class="auth-wall-overlay" id="authWall">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="authTitle">සම්බන්ධ වන්න</h3>
+                <button class="close-modal-btn">&times;</button>
+            </div>
+            
+            
+            <div class="auth-tabs">
+                <button class="auth-tab-btn active" data-target="loginFormBox">Login</button>
+                <button class="auth-tab-btn" data-target="registerFormBox">Register</button>
+            </div>
+
+            <!-- Login Form -->
+             
+            <form id="loginFormBox" class="auth-form active">
+                
+                <div class="form-group">
+                    <label for="loginMobile">Mobile Number</label>
+                    <input type="text" id="loginMobile" placeholder="e.g. 0717654321" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="loginPassword" placeholder="Enter password" required>
+                        <button type="button" class="eye-icon" onclick="togglePassword('loginPassword')">👁️</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-full">ඇතුළු වන්න (Login)</button>
+            </form>
+
+            <!-- Register Form -->
+             
+            <form id="registerFormBox" class="auth-form">
+               
+                <div class="form-group">
+                    <label for="regMobile">Mobile Number</label>
+                    <input type="text" id="regMobile" placeholder="e.g. 0717654321" required>
+                </div>
+                <div class="form-group">
+                    <label for="regPassword">Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="regPassword" placeholder="Enter password" required>
+                        <button type="button" class="eye-icon" onclick="togglePassword('regPassword')">👁️</button>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="regConfirmPassword">Re-enter Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="regConfirmPassword" placeholder="Confirm password" required>
+                        <button type="button" class="eye-icon" onclick="togglePassword('regConfirmPassword')">👁️</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-full">ලියාපදිංචි වන්න (Register)</button>
+                <p>කරුණාකර වෙබ් අඩවියට පිවිසීමට ලියාපදිංචි වන්න. මේ සේවාව සඳහා දිනකට රු.5 සහ රජයේ බදු අයවේ. </p> 
+            </form>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div class="modal-overlay" id="profileModal">
+        <div class="modal-content">
+            <button class="close-modal-btn" id="closeProfileModal">&times;</button>
+            <h3>Profile</h3>
+            
+            <div class="profile-info">
+                <div class="profile-avatar">👤</div>
+                <div class="profile-number" id="displayProfileNumber">071XXXXXXX</div>
+            </div>
+            
+            <button class="btn-full" id="changePasswordBtn">Change Password</button>
+            <button class="btn-outline" id="logoutBtn">Logout</button>
+            <button class="btn-danger-outline" id="unsubscribeBtn">Unsubscribe Service</button>
+        </div>
+    </div>
+
+    <!-- Main Logic -->
+    <script src="js/main.js"></script>
+</body>
+</html>
